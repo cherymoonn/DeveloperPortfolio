@@ -5,8 +5,8 @@
 | Platform | Progress |
 |---|---|
 | GitHub | Active |
-| HackerRank | Not started |
-| LeetCode | Not started |
+| HackerRank | Python (Basic) certificate earned |
+| LeetCode | 2 Easy problems solved |
 
 ## Projects
 
@@ -61,4 +61,4 @@ Month 1: Complete 10 HackerRank problems, attempt Python Basic test
 
 Month 2: Solve 10 LeetCode Easy problems, complete HTML LAB on freeCodeCamp
 
-Month 3: Earn HackerRank Python Basic certificate, reach 25 LeetCode Easy problems
+Month 3: Reach 25 LeetCode Easy problems (HackerRank Python Basic certificate: done)
