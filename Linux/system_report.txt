@@ -1,0 +1,40 @@
+============================================
+ SYSTEM HEALTH REPORT — 2026-10-19
+============================================
+
+[CPU INFO]
+Intel(R) Xeon(R) W-11955M CPU @ 2.60GHz
+
+[MEMORY USAGE]
+ Used: 607Mi / Total: 15Gi (Free: 14Gi)
+
+[DISK USAGE]
+ /usr/lib/modules/6.18.54.1-microsoft-standard-WSL2 Used: 0      / 7.8G   (0%)
+ /usr/lib/linux-tools/6.18.54.1-microsoft-standard-WSL2 Used: 97M    / 97M    (100%)
+ /mnt/wsl             Used: 4.0K   / 7.8G   (1%)
+ /usr/lib/wsl/drivers Used: 127G   / 476G   (27%)
+ /                    Used: 1.3G   / 1007G  (1%)
+ /mnt/wslg            Used: 44K    / 7.8G   (1%)
+ /usr/lib/wsl/lib     Used: 0      / 7.8G   (0%)
+ /init                Used: 3.4M   / 7.8G   (1%)
+ /run                 Used: 552K   / 7.8G   (1%)
+ /run/lock            Used: 0      / 7.8G   (0%)
+ /run/shm             Used: 0      / 7.8G   (0%)
+ /mnt/wslg/versions.txt Used: 80K    / 7.8G   (1%)
+ /mnt/wslg/doc        Used: 80K    / 7.8G   (1%)
+ /mnt/c               Used: 127G   / 476G   (27%)
+ /mnt/d               Used: 25G    / 477G   (6%)
+ /run/credentials/systemd-journald.service Used: 0      / 1.0M   (0%)
+ /run/credentials/systemd-resolved.service Used: 0      / 1.0M   (0%)
+ /run/credentials/getty@tty1.service Used: 0      / 1.0M   (0%)
+
+[TOP 5 PROCESSES BY CPU]
+ /sbin/init             PID:1      CPU:0.0   MEM:0.0
+ /usr/lib/systemd/systemd-udevd PID:87     CPU:0.0   MEM:0.0
+ /usr/bin/python3       PID:113    CPU:0.0   MEM:0.1
+ /usr/bin/python3       PID:239    CPU:0.0   MEM:0.2
+ /usr/lib/systemd/systemd-journald PID:45     CPU:0.0   MEM:0.1
+
+[UPTIME]
+ 13:44:10 up 19 min,  1 user,  load average: 0.03, 0.07, 0.02
+============================================

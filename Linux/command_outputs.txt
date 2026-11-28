@@ -1,0 +1,39 @@
+## uname -a
+Linux DEEPENDRA 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+
+## whoami
+shreyaa
+
+## free -h
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       627Mi        14Gi        11Mi       263Mi        14Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+## df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+## ps aux | head -5
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  24504 15376 ?        Ss   07:21   0:02 /usr/lib/systemd/systemd --system --deserialize=66
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  07:21   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   07:21   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  07:21   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+
+## ls -la ~/cse103_lab/LAB2
+total 56
+drwxr-xr-x 3 shreyaa shreyaa 4096 Oct 19 14:54 .
+drwxr-xr-x 4 shreyaa shreyaa 4096 Nov  2 13:39 ..
+-rw-r--r-- 1 shreyaa shreyaa  561 Oct 19 14:48 buggy_script.sh
+-rwxr-xr-x 1 shreyaa shreyaa  316 Oct 19 14:54 defensive_script.sh
+-rwxr-xr-x 1 shreyaa shreyaa  454 Oct 19 14:52 fixed_script.sh
+-r--r--r-- 1 shreyaa shreyaa    0 Oct 19 14:31 perm_test.sh
+drwxr-xr-x 3 shreyaa shreyaa 4096 Oct 19 13:59 project1
+-rwxr-xr-x 1 shreyaa shreyaa  397 Oct 19 13:30 script1_hello.sh
+-rwxr-xr-x 1 shreyaa shreyaa  497 Oct 19 13:33 script2_loops.sh
+-rwxr-xr-x 1 shreyaa shreyaa  564 Oct 19 13:34 script3_functions.sh
+-rwxr-xr-x 1 shreyaa shreyaa  794 Oct 19 13:38 script4_backup.sh
+-rwxr-xr-x 1 shreyaa shreyaa  574 Oct 19 13:41 script5_organizer.sh
+-rwxr-xr-x 1 shreyaa shreyaa  742 Oct 19 13:43 script6_sysreport.sh
+-rw-r--r-- 1 shreyaa shreyaa  104 Oct 19 14:02 students.txt
+-rw-r--r-- 1 shreyaa shreyaa 1685 Oct 19 13:44 system_report.txt
